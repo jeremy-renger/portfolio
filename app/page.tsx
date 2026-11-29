@@ -26,7 +26,7 @@ export default function HomePage() {
       <main className="main">
         <section className="hero reveal home-hero">
           <div className="home-hero-copy">
-            <p className="hero-subtitle">Software Engineer · Data Visualization · Interactive Systems</p>
+            <p className="hero-subtitle">Data Technician · Data Visualization · Interactive Systems</p>
             <h1 className="hero-title">I build interfaces that make dense technical data readable.</h1>
             <p className="hero-copy">
               Two case studies: a real-data map of {songs} songs built with UMAP and t-SNE, and a research atlas

@@ -17,21 +17,21 @@ const workSans = Work_Sans({
 });
 
 const description =
-  `Software engineer building interfaces for dense technical data: a real-data UMAP/t-SNE map of ${summary.count.toLocaleString('en-US')} songs and an evidence-first research atlas.`;
+  `Data technician building interfaces for dense technical data: a real-data UMAP/t-SNE map of ${summary.count.toLocaleString('en-US')} songs and an evidence-first research atlas.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
-  title: `${SITE.name} | Software Engineer`,
+  title: `${SITE.name} | Data Technician`,
   description,
   alternates: { canonical: '/' },
   openGraph: {
     type: 'website',
     url: '/',
     siteName: SITE.name,
-    title: `${SITE.name} | Software Engineer`,
+    title: `${SITE.name} | Data Technician`,
     description
   },
-  twitter: { card: 'summary_large_image', title: `${SITE.name} | Software Engineer`, description }
+  twitter: { card: 'summary_large_image', title: `${SITE.name} | Data Technician`, description }
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
